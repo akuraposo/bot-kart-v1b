@@ -124,7 +124,7 @@ NF.drawHUD = function (ctx, race, view) {
       NF.rr(ctx, segX, gy + 116, 82 * frac, 20, 9); ctx.fill(); ctx.globalAlpha = 1;
     }
   });
-  text(ctx, p.drifting ? (p.driftTier ? NF.DRIFT_TIERS[p.driftTier - 1].short + ' SPARKS — RELEASE!' : 'CHARGING…')
+  text(ctx, p.drifting ? (p.driftTier ? NF.DRIFT_TIERS[p.driftTier - 1].short + ' — RELEASE!' : 'CHARGING…')
        : 'SHIFT + STEER = DRIFT', gx + 20, gy + 164, 20, p.driftTier ? tierColors[p.driftTier - 1] : '#8fa8c4');
 };
 
